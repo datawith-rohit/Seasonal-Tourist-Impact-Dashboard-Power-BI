@@ -69,10 +69,5 @@ The primary objective of this project is to:
 
 ---
 
-## Professional Note
-This project was developed as part of a **competitive hackathon**, reflecting the ability to deliver **high-quality analytical solutions under time constraints**, while adhering to industry-standard data analytics practices.
-
----
-
 ## Feedback
 Constructive feedback and professional suggestions are welcome.
